@@ -1,0 +1,21 @@
+{
+  "tier1_exchanges": {
+    "binance": "https://www.binance.com/en/feed/",
+    "coinbase": "https://blog.coinbase.com/feed"
+  },
+  "tier1_media": {
+    "coindesk": "https://coindesk.com/arc/outboundfeeds/rss/",
+    "cointelegraph": "https://cointelegraph.com/rss",
+    "theblock": "https://www.theblock.co/rss.xml",
+    "decrypt": "https://decrypt.co/feed"
+  },
+  "tier2_research": {
+    "chainlink": "https://blog.chain.link/rss/",
+    "a16z": "https://a16zcrypto.com/feed/",
+    "paradigm": "https://www.paradigm.xyz/rss",
+    "messari": "https://messari.io/rss"
+  },
+  "tier3_regulatory": {
+    "sec": "https://www.sec.gov/news/pressreleases.rss"
+  }
+}

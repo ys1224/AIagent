@@ -1,0 +1,41 @@
+# Crypto Agent Dependencies
+
+# RSS and Feed Processing  
+feedparser>=6.0.10
+aiohttp>=3.8.0
+beautifulsoup4>=4.12.0
+
+# CoinGecko API
+pycoingecko>=3.1.0
+requests>=2.31.0
+
+# Telegram Bot
+python-telegram-bot>=20.0
+
+# Scheduling and Time
+APScheduler>=3.10.0
+pytz>=2023.3
+
+# Database
+aiosqlite>=0.19.0
+sqlalchemy>=2.0.0
+
+# Configuration
+PyYAML>=6.0
+python-dotenv>=1.0.0
+
+# Text Processing
+nltk>=3.8
+textblob>=0.17.1
+
+# Utilities
+asyncio-throttle>=1.0.2
+hashlib
+json
+logging
+datetime
+typing
+dataclasses
+
+# Existing dependencies (from main project)
+# langchain-mcp-adapters>=0.1.9  # Already in main requirements

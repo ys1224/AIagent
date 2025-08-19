@@ -1,0 +1,44 @@
+{
+  "priority_keywords": {
+    "high": {
+      "restaking": ["restaking", "eigenlayer", "lrt", "liquid restaking", "restaking tokens"],
+      "regulatory": ["SEC", "ETF", "regulation", "MiCA", "ESMA", "policy", "compliance"],
+      "defi_governance": ["governance", "DAO", "proposal", "vote"]
+    },
+    "medium": {
+      "defi": ["defi", "decentralized finance", "yield", "liquidity", "tvl"],
+      "ethereum": ["ethereum", "eth", "layer 2", "l2", "scaling"],
+      "institutional": ["institutional", "adoption", "enterprise", "corporate"]
+    },
+    "low": {
+      "general": ["bitcoin", "btc", "crypto", "cryptocurrency", "blockchain"],
+      "meme": ["meme", "memecoin", "community", "viral"]
+    }
+  },
+  "filter_keywords": {
+    "include": [
+      "restaking", "eigenlayer", "lrt", "SEC", "ETF", "regulation", 
+      "bitcoin", "ethereum", "defi", "yield", "tvl", "governance",
+      "institutional", "adoption", "meme", "memecoin"
+    ],
+    "exclude": [
+      "gambling", "casino", "ponzi", "scam", "hack", "exploit",
+      "rug pull", "exit scam", "fraud"
+    ],
+    "event_keywords": [
+      "hack", "exploit", "pause", "suspend", "investigation",
+      "lawsuit", "settlement", "approval", "launch", "merger"
+    ]
+  },
+  "compliance": {
+    "forbidden_words": [
+      "buy", "sell", "purchase", "invest", "investment advice",
+      "guaranteed", "profit", "returns", "recommendation",
+      "financial advice", "should buy", "should sell"
+    ],
+    "preferred_phrases": [
+      "市场正在关注", "数据显示", "值得观察", "分析师指出",
+      "报告显示", "趋势表明", "研究发现", "监管动态"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "Bash(uv lock:*)",
+      "Bash(ls:*)",
+      "Bash(uv sync:*)",
+      "Bash(python3 -m pip install:*)",
+      "Bash(python3:*)"
+    ],
+    "deny": []
+  }
+}

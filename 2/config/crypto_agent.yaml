@@ -1,0 +1,78 @@
+# Crypto Twitter Agent Configuration
+
+# 时区和调度配置
+timezone: "America/New_York"
+schedule:
+  rss_fetch_interval: 15  # minutes
+  draft_generation_time: "14:00"  # 2PM ET
+  first_tweet_time: "16:00"       # 4PM ET  
+  second_tweet_time: "21:00"      # 9PM ET
+
+# API配置
+apis:
+  coingecko:
+    base_url: "https://api.coingecko.com/api/v3"
+    rate_limit: 10  # calls per minute
+    cache_ttl: 300  # seconds
+    top_coins_count: 20
+  
+  telegram:
+    confirmation_timeout: 60  # minutes
+    max_retries: 3
+
+# 内容策略
+content:
+  max_tweet_length: 280
+  max_thread_length: 2
+  
+  # 市场异动阈值 - 专注小币种和深度洞察
+  market_focus:
+    # BTC/ETH价格异动不纳入推文内容(太常见)
+    exclude_major_coins: true
+    exclude_coins: ["bitcoin", "ethereum", "btc", "eth"]
+    
+    # 只关注这些类型的价格异动
+    focus_categories:
+      - "altcoins"      # 山寨币异动更有话题性
+      - "defi_tokens"   # DeFi代币动态
+      - "new_listings"  # 新上市代币
+      - "ecosystem_tokens"  # 生态代币异动
+    
+    # 调高异动阈值，只关注真正大幅异动
+    altcoin_threshold:
+      change_24h: 15.0    # 24h涨跌超过15%才算异动  
+      change_1h: 8.0      # 1h涨跌超过8%才算异动
+      min_market_cap: 100000000  # 至少1亿美元市值才关注
+  
+  templates:
+    news_only: "{opening} {summary} {reaction} {closing} {hashtags}"
+    news_with_market: "{opening} {summary} {market_note} {reaction} {closing} {hashtags}"
+    market_only: "{opening} {market_note} {personal_take} {closing} {hashtags}"
+    regulatory: "{opening} {summary} {personal_take} {closing} {hashtags}"
+    defi: "{opening} {summary} {market_note} {personal_take} {closing} {hashtags}"
+
+# 合规配置
+compliance:
+  auto_add_disclaimer: true
+  disclaimer_text: "DYOR #NotFinancialAdvice"
+  max_violations: 0  # 零容忍违规
+
+# 数据库配置
+database:
+  path: "data/crypto_agent.db"
+  news_retention_hours: 48
+  tweet_history_retention_days: 90
+  price_cache_ttl: 300  # seconds
+
+# 日志配置
+logging:
+  level: "INFO"
+  file: "data/logs/crypto_agent.log"
+  max_size: "10MB"
+  backup_count: 5
+
+# 错误处理
+error_handling:
+  max_consecutive_failures: 3
+  retry_delay: 60  # seconds
+  notification_threshold: 5  # errors
